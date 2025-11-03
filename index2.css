@@ -1,0 +1,179 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    background-color: rgb(233, 203, 167);
+}
+.Ul1{
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: repeat(5, 150px);
+    gap: 15px;
+
+}
+.li1{
+    border: 2px solid;
+    /* width: 100px; */
+    height: 40px;
+    text-align: center;
+    align-content: center;
+    border-radius: 10px;
+    color: rgb(168, 94, 29);
+}
+.li1:hover{
+    background-color: orangered;
+    color: white;
+}
+h4{
+    color: orangered;
+    margin-left: 20px;
+}
+.Section1{
+    display: grid;
+    grid-template-columns: repeat(4,300px);
+    justify-content: space-evenly;
+    row-gap: 50px;
+}
+    
+.div1{
+    height: 430px;
+    width: 300px;
+    background-color: white;
+    border-radius: 20px;
+}
+.Img-div{
+    background-image: url("http://ammaspastries.in/images/products/1756987273_thumb_68b97f89665a1.webp");
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Img-div1{
+    background-image: url("https://ammaspastries.in/images/products/1756987272_thumb_68b97f88bc94c.webp");
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Img-div2{
+    background-image: url("https://ammaspastries.in/images/products/1756987272_thumb_68b97f883b828.webp");
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Img-div3{
+    background-image: url("https://ammaspastries.in/images/products/1756986983_thumb_68b97e670b1bd.webp");
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Img-div4{
+    background-image: url("https://ammaspastries.in/images/products/1756986982_thumb_68b97e667f558.webp");
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+.Img-div5{
+    background-image: url("https://ammaspastries.in/images/products/1756986981_thumb_68b97e65e8f32.webp");
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Img-div6{
+    background-image: url("https://ammaspastries.in/images/products/1756986981_thumb_68b97e656c214.webp");
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+.Img-div7{
+    background-image: url("https://ammaspastries.in/images/products/1756986980_thumb_68b97e64e04e8.webp");
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+.Img-div8{
+    background-image: url("https://ammaspastries.in/images/products/1756986980_thumb_68b97e6461ba8.webp");
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Img-div9{
+    background-image: url("https://ammaspastries.in/images/products/1756985763_thumb_68b979a350a5a.webp");
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Img-div10{
+    background-image: url("https://ammaspastries.in/images/products/1756985762_thumb_68b979a2c0a55.webp");
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Img-div11{
+    background-image: url("https://ammaspastries.in/images/products/1756985762_thumb_68b979a23b2e7.webp");
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+button{
+    width: 280px;
+    height: 40px;
+    background-color: orangered;
+    color: white;
+    font-weight: 400;
+    font-size: 15px;
+    margin: 10px;
+}
+.div11{
+    background-color: white;
+    line-height: 5px;
+    padding: 2px;
+}
+.Fotter-Section{
+    background-color: rgb(236, 234, 234);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.Div1{
+    border: 2px light black;
+    padding: 20px;
+}
+h4{
+    color: orangered;
+}
+p{
+    line-height: 5px;
+    padding-left :5px; ;
+}
+input{
+    width: 300px;
+    height: 25px;
+}
+hr{
+    height: 4px;
+}
